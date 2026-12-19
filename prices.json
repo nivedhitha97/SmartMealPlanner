@@ -1,0 +1,46 @@
+[
+ {
+  "ingredientName": "Bell Pepper",
+  "pricePer100g": 1.567,
+  "cheapestStore": "Hoogvliet",
+  "cheapestProduct": "Sensations Red Sweet Paprika flavour",
+  "cheapestPrice": 2.35,
+  "cheapestSize": "150 g",
+  "cheapestPricePer100g": 1.567,
+  "storeCount": 1,
+  "productCount": 1
+ },
+ {
+  "ingredientName": "Broccoli",
+  "pricePer100g": 0.518,
+  "cheapestStore": "Hoogvliet",
+  "cheapestProduct": "BIO Broccoli",
+  "cheapestPrice": 2.59,
+  "cheapestSize": "",
+  "cheapestPricePer100g": 0.518,
+  "storeCount": 1,
+  "productCount": 1
+ },
+ {
+  "ingredientName": "Butter",
+  "pricePer100g": 1.036,
+  "cheapestStore": "Hoogvliet",
+  "cheapestProduct": "Biologische ongezouten roomboter",
+  "cheapestPrice": 2.59,
+  "cheapestSize": "250 g",
+  "cheapestPricePer100g": 1.036,
+  "storeCount": 1,
+  "productCount": 1
+ },
+ {
+  "ingredientName": "Parmesan Cheese",
+  "pricePer100g": 2.495,
+  "cheapestStore": "Hoogvliet",
+  "cheapestProduct": "Italiaanse Parmigiano Reggiano",
+  "cheapestPrice": 4.99,
+  "cheapestSize": "200g",
+  "cheapestPricePer100g": 2.495,
+  "storeCount": 1,
+  "productCount": 1
+ }
+]

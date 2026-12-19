@@ -1,0 +1,36 @@
+[
+ {
+  "id": "53E10790-4C80-5000-A967-D3DB7FDE3CDC",
+  "storeName": "Hoogvliet",
+  "productName": "Royaal chocoladehagel",
+  "category": "Snacks",
+  "offerPrice": 2.99,
+  "regularPrice": 5.99,
+  "unitLabel": "390 g",
+  "validUntil": "2026-12-20T22:59:59Z",
+  "observedAt": null,
+  "regionId": "NL",
+  "notes": "korting",
+  "dealText": "korting",
+  "ingredientName": null,
+  "imageURL": null,
+  "source": "Open Prices"
+ },
+ {
+  "id": "7BD73C45-A6B2-5DBD-AFD7-B3EB5948D32A",
+  "storeName": "Albert Heijn",
+  "productName": "AH Blauwe bessen",
+  "category": "Produce",
+  "offerPrice": 3.69,
+  "regularPrice": 4.99,
+  "unitLabel": "300 g",
+  "validUntil": "2026-12-20T22:59:59Z",
+  "observedAt": null,
+  "regionId": "NL",
+  "notes": "korting",
+  "dealText": "korting",
+  "ingredientName": null,
+  "imageURL": null,
+  "source": "Open Prices"
+ }
+]
